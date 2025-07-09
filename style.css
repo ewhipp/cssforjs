@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Lato', sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+  font-family: 'Lato';
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+/* Add styles here! */
+
+.max-width-wrapper {
+  --primary-color: hsl(160deg, 100%, 30%);
+  --secondary-color-light: hsl(45deg, 100%, 50%);
+  --secondary-color-dark: hsl(45deg, 100%, 40%);
+  --gray-0: hsl(0deg, 0%, 0%);
+  --gray-1: hsl(0deg, 0%, 10%);
+  --gray-2: hsl(0deg, 0%, 30%);
+  --gray-3: hsl(0deg, 0%, 40%);
+  --gray-4: hsl(0deg, 0%, 60%);
+  --gray-5: hsl(0deg, 0%, 100%);
+  border-bottom: 4px solid var(--gray-4);
+}
+
+.max-width-wrapper.h1 {
+  color: var(--gray-1);
+}
+
+strong {
+  color: var(--primary-color);
+}
+
+.intro-chunk {
+  padding: 1.75rem;
+}
+
+.title {
+  padding-bottom: 2rem;
+  padding-top: 2.5rem;
+}
+
+.intro-chunk > p:last-child {
+  padding-top: 1rem;
+}
+
+.indented-heading {
+  padding: 0.5rem 0.5rem;
+  max-width:90%;
+  margin-right: -0.5rem;
+  font-size: 1.25rem;
+  text-wrap: wrap;
+  background-color: var(--secondary-color-light);
+  border-bottom: 0.5rem solid var(--secondary-color-dark);
+}
+
+.card {
+  padding: 0.5rem 0;
+  border-bottom: 0.5rem solid var(--gray-4);
+  background-color: var(--gray-5);
+}
+
+.card > p {
+  padding: 1rem 0.5rem;
+}
+
+
+
+
+section {
+  border-bottom: 2rem solid var(--gray-2)
+
+}
