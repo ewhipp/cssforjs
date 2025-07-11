@@ -100,6 +100,11 @@ strong {
   border-bottom: 0.5rem solid var(--secondary-color-dark);
 }
 
+section.max-width-wrapper:last-of-type{
+  background-color: var(--gray-3);
+  padding: 2rem 0;
+}
+
 .card {
   padding: 0.5rem 0;
   border-bottom: 0.5rem solid var(--gray-4);
@@ -110,7 +115,7 @@ strong {
   padding: 1rem 0.5rem;
 }
 .card.div:first-child {
-  border-top: 2rem solid var(--gray-2);
+  border-top: 1rem solid var(--gray-2);
 }
 
 /* small devices */
@@ -120,11 +125,35 @@ strong {
 
 /* medium devices */
 @media only screen and (min-width: 600px) {
-  
+  .intro-chunk {
+    width: 40%;
+    word-wrap: break-word;
+    text-overflow: ellipsis;
+  }
 }
 
 
 /* Large device */
 @media only screen and (min-width: 992px) {
-  
+  .card {
+    width: 50%;
+    margin: auto;
+  }
+
+  .indented-heading {
+    max-width: 40%;
+    margin-left: -8px;
+  }
+
+  .intro-chunk {
+    width: 20%;
+    margin-left: 20%;
+    word-wrap: break-word;
+    text-overflow: ellipsis;
+  }
+
+  section.max-width-wrapper:last-of-type{
+    background-color: var(--gray-3);
+    padding: 2rem;
+  }
 }
